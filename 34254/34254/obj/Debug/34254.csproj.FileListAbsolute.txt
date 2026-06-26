@@ -1,0 +1,7 @@
+C:\Users\Админ\source\repos\34254\34254\bin\Debug\34254.exe.config
+C:\Users\Админ\source\repos\34254\34254\bin\Debug\34254.exe
+C:\Users\Админ\source\repos\34254\34254\bin\Debug\34254.pdb
+C:\Users\Админ\source\repos\34254\34254\obj\Debug\34254.csproj.AssemblyReference.cache
+C:\Users\Админ\source\repos\34254\34254\obj\Debug\34254.csproj.CoreCompileInputs.cache
+C:\Users\Админ\source\repos\34254\34254\obj\Debug\34254.exe
+C:\Users\Админ\source\repos\34254\34254\obj\Debug\34254.pdb

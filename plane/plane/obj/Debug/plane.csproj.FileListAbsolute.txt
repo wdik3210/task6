@@ -1,0 +1,10 @@
+C:\Users\Админ\source\repos\plane\plane\bin\Debug\plane.exe.config
+C:\Users\Админ\source\repos\plane\plane\bin\Debug\plane.exe
+C:\Users\Админ\source\repos\plane\plane\bin\Debug\plane.pdb
+C:\Users\Админ\source\repos\plane\plane\obj\Debug\plane.csproj.AssemblyReference.cache
+C:\Users\Админ\source\repos\plane\plane\obj\Debug\plane.Form1.resources
+C:\Users\Админ\source\repos\plane\plane\obj\Debug\plane.Properties.Resources.resources
+C:\Users\Админ\source\repos\plane\plane\obj\Debug\plane.csproj.GenerateResource.cache
+C:\Users\Админ\source\repos\plane\plane\obj\Debug\plane.csproj.CoreCompileInputs.cache
+C:\Users\Админ\source\repos\plane\plane\obj\Debug\plane.exe
+C:\Users\Админ\source\repos\plane\plane\obj\Debug\plane.pdb

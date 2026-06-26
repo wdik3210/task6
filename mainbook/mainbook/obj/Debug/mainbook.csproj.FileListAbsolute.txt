@@ -1,0 +1,10 @@
+C:\Users\Админ\source\repos\mainbook\mainbook\bin\Debug\mainbook.exe.config
+C:\Users\Админ\source\repos\mainbook\mainbook\bin\Debug\mainbook.exe
+C:\Users\Админ\source\repos\mainbook\mainbook\bin\Debug\mainbook.pdb
+C:\Users\Админ\source\repos\mainbook\mainbook\obj\Debug\mainbook.csproj.AssemblyReference.cache
+C:\Users\Админ\source\repos\mainbook\mainbook\obj\Debug\mainbook.Form1.resources
+C:\Users\Админ\source\repos\mainbook\mainbook\obj\Debug\mainbook.Properties.Resources.resources
+C:\Users\Админ\source\repos\mainbook\mainbook\obj\Debug\mainbook.csproj.GenerateResource.cache
+C:\Users\Админ\source\repos\mainbook\mainbook\obj\Debug\mainbook.csproj.CoreCompileInputs.cache
+C:\Users\Админ\source\repos\mainbook\mainbook\obj\Debug\mainbook.exe
+C:\Users\Админ\source\repos\mainbook\mainbook\obj\Debug\mainbook.pdb
